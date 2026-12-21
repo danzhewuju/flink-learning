@@ -1,0 +1,20 @@
+flink-runtime/src/test/java/org/apache/flink/runtime/taskexecutor/TaskExecutorSubmissionTest.java
+  h_0e4df4cac8ea31 46,55,62,68,301-355,898-919,1015-1048,1080
+flink-runtime/src/main/java/org/apache/flink/runtime/executiongraph/ExecutionAttemptID.java
+  h_0e4df4cac8ea31 64-75
+flink-runtime/src/test/java/org/apache/flink/runtime/taskexecutor/slot/TaskSlotTableImplTest.java
+  h_0e4df4cac8ea31 28-30,520-577
+flink-runtime/src/main/java/org/apache/flink/runtime/taskexecutor/slot/TaskSlot.java
+  h_0e4df4cac8ea31 189-191,214-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "96e7832713c1cb2178a9a5ba1419979a574ae8b4",
+  "prompts": {},
+  "humans": {
+    "h_0e4df4cac8ea31": {
+      "author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}

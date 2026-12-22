@@ -1,0 +1,25 @@
+flink-runtime/src/test/java/org/apache/flink/runtime/taskexecutor/TaskExecutorTest.java
+  s_a4ccec78795124::t_53ed5ac8f2a71b 2605-2606,2637-2638,2641,2657-2664,2666-2667,2677,2682-2691
+  s_a4ccec78795124::t_4ddb6dacd351f1 2668
+  s_a4ccec78795124::t_a4cb9ce3965022 2678-2681
+  s_a4ccec78795124::t_b6a896a3afa788 1503-1510,1526
+  s_a4ccec78795124::t_a451b1164a531b 2607-2616,2619-2620,2665,2672-2676
+flink-runtime/src/main/java/org/apache/flink/runtime/taskexecutor/TaskExecutor.java
+  s_a4ccec78795124::t_d461dfd6356104 2046-2047
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "393491bde05b1256d71e6a5fc9c19982fbe8322a",
+  "prompts": {},
+  "sessions": {
+    "s_a4ccec78795124": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29d13-730e-7d20-bfc9-c6a270edb95a",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}

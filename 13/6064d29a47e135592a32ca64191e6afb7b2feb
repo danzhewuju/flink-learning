@@ -1,0 +1,23 @@
+flink-streaming-java/src/test/java/org/apache/flink/streaming/runtime/operators/windowing/WindowOperatorTest.java
+  s_ee7f7a2f52c6a4::t_abe8de9e25edc5 60,2037-2075
+flink-streaming-java/src/main/java/org/apache/flink/streaming/api/windowing/triggers/ProcessingTimeoutTrigger.java
+  s_ee7f7a2f52c6a4::t_d0f5a05c67d3d7 108-109,112
+flink-streaming-java/src/main/java/org/apache/flink/streaming/api/windowing/triggers/AsyncProcessingTimeoutTrigger.java
+  s_ee7f7a2f52c6a4::t_d0f5a05c67d3d7 137-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "136064d29a47e135592a32ca64191e6afb7b2feb",
+  "prompts": {},
+  "sessions": {
+    "s_ee7f7a2f52c6a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c641-530a-7ac2-aad0-861f1393931f",
+        "model": "auto/gpt-6.2-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}

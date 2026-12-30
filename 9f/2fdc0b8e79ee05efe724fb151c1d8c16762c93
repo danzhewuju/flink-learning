@@ -1,0 +1,31 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/asyncprocessing/operators/windowing/AsyncWindowOperator.java
+  s_ee7f7a2f52c6a4::t_a079746fb4468b 523,719-724
+flink-runtime/src/main/java/org/apache/flink/streaming/runtime/operators/windowing/WindowOperator.java
+  s_ee7f7a2f52c6a4::t_a079746fb4468b 660,912-917
+flink-streaming-java/src/main/java/org/apache/flink/streaming/api/windowing/triggers/AsyncProcessingTimeoutTrigger.java
+  s_ee7f7a2f52c6a4::t_f5ed24a8ec0494 134-141,144-150
+  s_ee7f7a2f52c6a4::t_8c5935010437b2 142-143
+flink-streaming-java/src/main/java/org/apache/flink/streaming/api/windowing/triggers/ProcessingTimeoutTrigger.java
+  s_ee7f7a2f52c6a4::t_24900c34f45a8c 106,110,114-115,117
+  s_ee7f7a2f52c6a4::t_f5ed24a8ec0494 107-109,111-113,116
+flink-streaming-java/src/test/java/org/apache/flink/streaming/runtime/operators/windowing/ProcessingTimeoutTriggerTest.java
+  s_ee7f7a2f52c6a4::t_24900c34f45a8c 271-280
+  s_ee7f7a2f52c6a4::t_1d74d66c7c0a23 21-23,26-27,30,38-41,222-228,231-239,244-270,281
+  s_ee7f7a2f52c6a4::t_a08b0da843e7eb 229-230,240-243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "9f2fdc0b8e79ee05efe724fb151c1d8c16762c93",
+  "prompts": {},
+  "sessions": {
+    "s_ee7f7a2f52c6a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c641-530a-7ac2-aad0-861f1393931f",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "Alex <danyuhao@qq.com>"
+    }
+  }
+}
